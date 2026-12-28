@@ -32,12 +32,7 @@ esp32:
     type: esp-idf
 
 dashboard_import:
-  #package_import_url: ${repo_url}/v32board.yaml@${repo_ref}
-  remote_package:
-    url: ${repo_url}
-    ref: ${repo_ref}
-    files: [v32board.yaml]
-    refresh: 1s
+  package_import_url: ${repo_url}/v32board.yaml@${repo_ref}
 
 packages:
   remote_package:
