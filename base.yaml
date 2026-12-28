@@ -11,7 +11,7 @@ external_components:
       type: git
       url: ${repo_url}
       ref: ${repo_ref}
-      refresh: 1s
+    refresh: 1s
   # - source:
   #     type: local
   #     path: components
