@@ -35,8 +35,12 @@ dashboard_import:
   package_import_url: ${repo_url}/v32board.yaml@${repo_ref}
 
 packages:
-  remote_package: ${repo_url}/base.yaml@${repo_ref}
-
+  remote_package:
+    url: ${repo_url}
+    ref: ${repo_ref}
+    files: [base.yaml]
+    refresh: 1s
+    
 switch:
   - platform: ratgdo
     id: ${id_prefix}_led
